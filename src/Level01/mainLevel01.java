@@ -6,16 +6,16 @@ import java.util.Scanner;
 public class mainLevel01 {
     public static void main(String[] args) {
 
-//        //Bài 01: Xoá nguyên âm trong chuỗi
-//        Scanner sc = new Scanner(System.in);
-//        System.out.println("Please enter the value:");
-//        String inputValue = sc.nextLine();
-//        //Option 01: Không dùng replaceAll
-//        String outputValue = removeVowelsFunction.removeVowels(inputValue);
-//        System.out.println("The Final Result: " + outputValue);//outputValue là biến String, ko dùng trực tiếp ".removeVowels02()"
-//        //Option 02: Dùng replaceAll
-//        RemoveVowelsFunction02 finalOutput = new RemoveVowelsFunction02();
-//        System.out.println("The Final Output: " + finalOutput.removeVowels02(inputValue));//finalOutput là đối tượng nên dùng trực tiếp ".removeVowels02()"
+        //Bài 01: Xoá nguyên âm trong chuỗi
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Please enter the value:");
+        String inputValue = sc.nextLine();
+        //Option 01: Không dùng replaceAll
+        String outputValue = removeVowelsFunction.removeVowels(inputValue);
+        System.out.println("The Final Result: " + outputValue);//outputValue là biến String, ko dùng trực tiếp ".removeVowels02()"
+        //Option 02: Dùng replaceAll
+        RemoveVowelsFunction02 finalOutput = new RemoveVowelsFunction02();
+        System.out.println("The Final Output: " + finalOutput.removeVowels02(inputValue));//finalOutput là đối tượng nên dùng trực tiếp ".removeVowels02()"
 
         System.out.println("==========================================");
 
