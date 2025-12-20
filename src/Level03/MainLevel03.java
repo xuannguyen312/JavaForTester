@@ -9,6 +9,7 @@ public class MainLevel03 {
 
         public static void main(String[] args) {
 
+            System.out.println("=================Assignment 01 - Level 03: Find two numbers that add up to a target sum==========================");
             // ===============================
             // BƯỚC 1: NHẬP DỮ LIỆU
             // ===============================
@@ -56,6 +57,8 @@ public class MainLevel03 {
             else {
                 System.out.println("Result: [" + result[0] + ", " + result[1] + "]");
             }
+
+            
         }
     }
 

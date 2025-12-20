@@ -7,6 +7,7 @@ public class mainLevel01 {
     public static void main(String[] args) {
 
         //Bài 01: Xoá nguyên âm trong chuỗi
+        System.out.println("=================Assignment 01 - Level 01: Remove Vowels==========================");
         Scanner sc = new Scanner(System.in);
         System.out.println("Please enter the value:");
         String inputValue = sc.nextLine();
@@ -17,7 +18,7 @@ public class mainLevel01 {
         RemoveVowelsFunction02 finalOutput = new RemoveVowelsFunction02();
         System.out.println("The Final Output: " + finalOutput.removeVowels02(inputValue));//finalOutput là đối tượng nên dùng trực tiếp ".removeVowels02()"
 
-        System.out.println("==========================================");
+        System.out.println("=================Assignment 02 - Level 01: Find Second Large Value==========================");
 
         //Bài 02: Tìm số nguyên lớn thứ hai trong mảng
         // ===============================
