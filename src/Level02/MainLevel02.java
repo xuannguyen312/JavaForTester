@@ -24,33 +24,49 @@ public class MainLevel02 {
          */
 
 
-        System.out.println("=================Assignment 02 - Level 02: Palindrome Checker==========================");
+        System.out.println("=================Assignment 02 - Level 02: Check Palindrome==========================");
         // ===============================
         // BƯỚC 1: NHẬP DỮ LIỆU
         // ===============================
-
         // Tạo đối tượng nhập chuỗi
         StringInput input = new StringInput();
-
         // Nhập chuỗi từ bàn phím
         String s = input.inputString();
 
         // ===============================
         // BƯỚC 2: XỬ LÝ LOGIC
         // ===============================
-
         // Tạo đối tượng kiểm tra palindrome
         PalindromeChecker checker = new PalindromeChecker();
-
         // Gọi hàm kiểm tra
         boolean result = checker.isPalindrome(s);
 
         // ===============================
         // BƯỚC 3: XUẤT KẾT QUẢ
         // ===============================
-
         // In kết quả ra màn hình
         System.out.println("Is palindrome? " + result);
+
+
+        System.out.println("=================Assignment 03 - Level 02: Remove the Duplicate Character==========================");
+        // ===============================
+        // BƯỚC 1: NHẬP DỮ LIỆU
+        // ===============================
+        InputReader inputValue = new InputReader();
+        String stringValue = inputValue.inputString();
+
+        // ===============================
+        // BƯỚC 2: XỬ LÝ LOGIC
+        // ===============================
+        DuplicateCharacterRemover remover = new DuplicateCharacterRemover();
+        String resultValue = remover.removeDuplicateChars(stringValue);
+
+        // ===============================
+        // BƯỚC 3: XUẤT KẾT QUẢ
+        // ===============================
+        System.out.println("Result: " + resultValue);
+
+
     }
 
     }

@@ -13,10 +13,8 @@ public class MainLevel03 {
             // ===============================
             // BƯỚC 1: NHẬP DỮ LIỆU
             // ===============================
-
             // Tạo đối tượng nhập dữ liệu
             ArrayListInputDynamic inputList = new ArrayListInputDynamic();
-
             // Nhập danh sách số và sort theo tăng dần
             ArrayList<Integer> numbers = inputList.inputArrayList();
             System.out.println("Your original array is:" + numbers);
@@ -30,25 +28,20 @@ public class MainLevel03 {
             Nó không tạo mảng mới
             Nó không có gì để println ra cả
              */
-
-
             // Nhập target
             int target = inputList.inputTarget();
 
             // ===============================
             // BƯỚC 2: XỬ LÝ LOGIC
             // ===============================
-
             // Tạo đối tượng xử lý Two Sum
             TwoSumFinder finder = new TwoSumFinder();
-
             // Tìm 2 vị trí có tổng bằng target
             int[] result = finder.findTwoSum(numbers, target);
 
             // ===============================
             // BƯỚC 3: XUẤT KẾT QUẢ
             // ===============================
-
             // Nếu không tìm thấy kết quả
             if (result.length == 0) {
                 System.out.println("No solution found");
@@ -58,7 +51,7 @@ public class MainLevel03 {
                 System.out.println("Result: [" + result[0] + ", " + result[1] + "]");
             }
 
-            
+
         }
     }
 
