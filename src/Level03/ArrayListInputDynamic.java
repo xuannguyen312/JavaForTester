@@ -3,9 +3,6 @@ package Level03;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-
-
-
     // Class này CHỈ dùng để nhập dữ liệu từ bàn phím
     public class ArrayListInputDynamic {
 
@@ -45,12 +42,21 @@ import java.util.Scanner;
         // Method nhập giá trị target
         public int inputTarget() {
 
-            // Tạo Scanner để đọc dữ liệu
             Scanner scanner = new Scanner(System.in);
-            // Yêu cầu người dùng nhập target
-            System.out.print("Enter target: ");
-            // Đọc và trả về giá trị target
-            return scanner.nextInt();
+            int target = 0;
+            boolean valid = false;
+
+            while (!valid) {
+                System.out.print("Enter target (integer only): ");
+                try {
+                    target = scanner.nextInt();
+                    valid = true; // đọc thành công → thoát vòng lặp
+                } catch (java.util.InputMismatchException e) {
+                    System.out.println("Invalid input! Please enter an integer.");
+                    scanner.nextLine(); // loại bỏ ký tự không hợp lệ trong buffer
+                }
+            }
+            return target;
         }
     }
 
